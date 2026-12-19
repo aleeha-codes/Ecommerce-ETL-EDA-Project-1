@@ -1,0 +1,4 @@
+id,title,category,brand,price,discount_pct,rating,stock,availability,final_price,low_stock,problem
+1,Essence Mascara Lash Princess,beauty,Essence,9.99,10.48,7.0,99,In Stock,8.94,False,rating: Input should be less than or equal to 5
+2,Eyeshadow Palette with Mirror,beauty,Glamour Beauty,19.99,18.19,8.0,34,In Stock,16.35,False,rating: Input should be less than or equal to 5
+3,Powder Canister,beauty,Velvet Touch,14.99,9.84,8.0,89,In Stock,13.51,False,rating: Input should be less than or equal to 5
