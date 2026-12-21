@@ -1,2 +1,0 @@
-id,title,category,brand,price,discount_pct,rating,stock,availability,final_price,low_stock,problem
-999999,Invalid Test Product,beauty,Essence,-100.0,10.48,7.0,99,In Stock,-89.52,False,price: Input should be greater than 0; rating: Input should be less than or equal to 5
